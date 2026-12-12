@@ -8,7 +8,7 @@ Je conçois de nombreux prototypes de jeux vidéo sous C#, j'aime tester et amé
 * **Outils :** VS Code, Git & GitHub
 
 #### 🔗 Retrouver les projets
-* 🎮 **Builds jouables :** Vous les retrouverez ici
+* 🎮 **Builds jouables :** Vous les retrouverez ici en releases ou sur [Itch.io @onframes](https://onframes.itch.io/)
 * 📺 **Devlogs & vidéos :** [YouTube @onframes](https://www.youtube.com/@onframesdev)
 * 💬 **Communauté & playtests :** [Rejoindre le Discord]([#] (https://discord.gg/jHJMa3fQjm))
 
